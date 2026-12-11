@@ -1,6 +1,6 @@
 <header class="page-heading">
   <h1>Filmy v kinách</h1>
-  <p>Najnovšie filmy premietané v slovenských kinách.</p>
+  <p>Aktuálne filmy v kinách na Slovensku.</p>
 </header>
 
 @if (isLoading()) {
@@ -8,11 +8,15 @@
 } @else if (errorMessage()) {
   <p class="page-message page-message--error" role="alert">{{ errorMessage() }}</p>
 } @else {
+  <p class="movie-source">{{ dataSource() }}</p>
   <div class="movie-card-container">
     @for (movie of movies(); track movie.id) {
       <app-movie-card [movie]="movie"></app-movie-card>
     } @empty {
-      <p class="page-message">V databáze zatiaľ nie sú žiadne filmy.</p>
+      <p class="page-message">TMDB momentálne nevrátilo žiadne filmy.</p>
     }
   </div>
+  @if (dataSource().includes('TMDB')) {
+    <footer class="tmdb-credit">This product uses the TMDB API but is not endorsed or certified by TMDB.</footer>
+  }
 }

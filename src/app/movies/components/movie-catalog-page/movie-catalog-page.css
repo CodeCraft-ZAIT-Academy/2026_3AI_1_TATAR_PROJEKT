@@ -21,3 +21,5 @@
 .page-message--error {
   color: #fca5a5;
 }
+.movie-source, .tmdb-credit { color: var(--color-muted); font-size: .85rem; }
+.tmdb-credit { margin-top: 2rem; }

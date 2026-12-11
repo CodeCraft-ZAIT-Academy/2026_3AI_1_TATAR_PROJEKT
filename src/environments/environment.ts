@@ -1,0 +1,3 @@
+export const environment = {
+  tmdbReadAccessToken: 'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiIxODU4ZmI1ZjM4NzIzMTBiNWE2MzBhMTBlZTMxMDhmOCIsIm5iZiI6MTc5Njk4NjMxOS4zMzYsInN1YiI6IjZiMWJkNWNmNDBkMDc0ZmUxMzk5NTAyNSIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.El9ZAAv1p9Aaz7t-KN7_PKz6JR-1J_-NR_jQ_CDzkSE',
+};
