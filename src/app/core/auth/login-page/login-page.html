@@ -1,0 +1,25 @@
+<section class="login-card">
+  <p class="login-eyebrow">Cinema Manager</p>
+  <h1>Prihlásenie</h1>
+  <p class="login-description">Prihlás sa a pokračuj k rezervácii alebo do administračného panelu.</p>
+  <form #loginForm="ngForm" (ngSubmit)="submit()">
+    <mat-form-field appearance="outline">
+      <mat-label>E-mail</mat-label>
+      <input matInput type="email" name="email" [(ngModel)]="email" required email />
+    </mat-form-field>
+    <mat-form-field appearance="outline">
+      <mat-label>Heslo</mat-label>
+      <input matInput type="password" name="password" [(ngModel)]="password" required />
+    </mat-form-field>
+    <mat-form-field appearance="outline">
+      <mat-label>Typ účtu</mat-label>
+      <mat-select name="role" [(ngModel)]="role">
+        <mat-option value="customer">Zákazník</mat-option>
+        <mat-option value="admin">Administrátor</mat-option>
+      </mat-select>
+    </mat-form-field>
+    @if (errorMessage()) { <p class="login-error" role="alert">{{ errorMessage() }}</p> }
+    <button mat-flat-button color="primary" type="submit" [disabled]="loginForm.invalid">Prihlásiť sa</button>
+  </form>
+  <p class="login-demo-note">Demo prihlásenie: zadaj ľubovoľný e-mail a heslo a vyber rolu.</p>
+</section>

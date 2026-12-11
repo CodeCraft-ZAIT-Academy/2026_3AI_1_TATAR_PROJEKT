@@ -1,0 +1,7 @@
+:host { display: grid; min-height: calc(100vh - 7rem); place-items: center; padding: 2rem 1rem; }
+.login-card { width: min(100%, 440px); padding: clamp(1.5rem, 5vw, 2.5rem); border: 1px solid var(--color-border); border-radius: 1rem; background: var(--color-surface); box-shadow: var(--shadow-card); }
+.login-eyebrow { color: var(--color-accent-hover); font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.login-description, .login-demo-note { color: var(--color-muted); }
+.login-card form { display: grid; gap: .4rem; margin-top: 1.5rem; }
+.login-error { color: #fca5a5; }
+.login-demo-note { margin: 1rem 0 0; font-size: .875rem; }

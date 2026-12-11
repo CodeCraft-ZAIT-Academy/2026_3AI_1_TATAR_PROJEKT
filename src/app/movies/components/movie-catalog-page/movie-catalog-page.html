@@ -1,1 +1,18 @@
-<p>movie-catalog-page works!</p>
+<header class="page-heading">
+  <h1>Filmy v kinách</h1>
+  <p>Najnovšie filmy premietané v slovenských kinách.</p>
+</header>
+
+@if (isLoading()) {
+  <p class="page-message" role="status">Načítavam filmy…</p>
+} @else if (errorMessage()) {
+  <p class="page-message page-message--error" role="alert">{{ errorMessage() }}</p>
+} @else {
+  <div class="movie-card-container">
+    @for (movie of movies(); track movie.id) {
+      <app-movie-card [movie]="movie"></app-movie-card>
+    } @empty {
+      <p class="page-message">V databáze zatiaľ nie sú žiadne filmy.</p>
+    }
+  </div>
+}

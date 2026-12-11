@@ -1,0 +1,23 @@
+.page-heading {
+  margin: 0 0 1.5rem;
+}
+
+.page-heading h1 {
+  margin-bottom: 0.35rem;
+}
+
+.page-heading p,
+.page-message {
+  color: var(--color-muted);
+}
+
+.movie-card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+  align-items: stretch;
+  gap: 1.25rem;
+}
+
+.page-message--error {
+  color: #fca5a5;
+}

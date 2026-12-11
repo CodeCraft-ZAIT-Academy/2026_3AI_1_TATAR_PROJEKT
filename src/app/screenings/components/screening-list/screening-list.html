@@ -1,1 +1,45 @@
-<p>screening-list works!</p>
+<header class="screenings-heading">
+  <p class="screenings-eyebrow">Cinema Manager</p>
+  <h1>Program kina</h1>
+  <p>Vyber si deň a čas predstavenia.</p>
+</header>
+@if (isLoading()) {
+  <p role="status">Načítavam program…</p>
+} @else if (errorMessage()) {
+  <p class="screenings-error" role="alert">{{ errorMessage() }}</p>
+} @else {
+  @if (days().length) {
+    <nav class="date-picker" aria-label="Vyberte deň premietania">
+      @for (day of days(); track day.date) {
+        <button class="date-option" type="button" [class.selected]="selectedDate() === day.date" [attr.aria-pressed]="selectedDate() === day.date" (click)="selectedDate.set(day.date)">
+          <span class="date-label">{{ day.date | date:'EEE':'':'sk-SK' }}</span>
+          <strong>{{ day.date | date:'d. M.' }}</strong>
+          <span class="date-count">{{ day.count }} {{ day.count === 1 ? 'predstavenie' : 'predstavení' }}</span>
+        </button>
+      }
+    </nav>
+    <section class="program-list" aria-label="Predstavenia vo vybraný deň">
+      @for (entry of dayProgram(); track entry.movie.id) {
+        <article class="program-movie">
+          <div class="movie-info">
+            <h2>{{ entry.movie.title }}</h2>
+            <p>{{ entry.movie.genres.join(' · ') }}</p>
+          </div>
+          <div class="showtimes">
+            @for (screening of entry.screenings; track screening.id) {
+              <a class="showtime" [routerLink]="['/screenings', screening.id, 'seats']">
+                <strong>{{ screening.startsAt | date:'HH:mm' }}</strong>
+                <span>{{ screening.format }} · {{ screening.language }}</span>
+                <small>{{ screening.price.toFixed(2) }} €</small>
+              </a>
+            }
+          </div>
+        </article>
+      } @empty {
+        <p>Na tento deň nie sú naplánované predstavenia.</p>
+      }
+    </section>
+  } @else {
+    <p>Momentálne nie sú zverejnené žiadne predstavenia.</p>
+  }
+}

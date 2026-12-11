@@ -1,1 +1,50 @@
-<p>seat-map works!</p>
+<header class="seat-page-heading">
+  <p class="seat-page-eyebrow">Rezervácia vstupeniek</p>
+  <h1>Vyber si sedadlá</h1>
+</header>
+@if (isLoading()) {
+  <p role="status">Načítavam mapu sály…</p>
+} @else if (errorMessage()) {
+  <p class="seat-error" role="alert">{{ errorMessage() }}</p>
+} @else if (screening() && movie()) {
+  <section class="seat-booking-layout">
+    <div class="seat-map-card">
+      <div class="screen-label">PLÁTNO</div>
+      <div class="seat-legend" aria-label="Legenda sedadiel">
+        <span><i class="seat-dot"></i> Voľné</span>
+        <span><i class="seat-dot seat-dot--selected"></i> Vybrané</span>
+        <span><i class="seat-dot seat-dot--reserved"></i> Obsadené</span>
+      </div>
+      <div class="seat-grid" aria-label="Mapa sedadiel">
+        @for (row of seatRows; track row) {
+          <div class="seat-row">
+            <span class="seat-row-label">{{ row }}</span>
+            @for (number of seatNumbers; track number) {
+              @let seat = row + number;
+              <button class="seat" type="button"
+                [class.seat--selected]="isSelected(seat)"
+                [class.seat--reserved]="isReserved(seat)"
+                [disabled]="isReserved(seat) || isSaving()"
+                [attr.aria-label]="'Sedadlo ' + seat + (isReserved(seat) ? ', obsadené' : '')"
+                [attr.aria-pressed]="isSelected(seat)"
+                (click)="toggleSeat(seat)">{{ number }}</button>
+            }
+          </div>
+        }
+      </div>
+    </div>
+    <aside class="booking-summary">
+      <h2>{{ movie()!.title }}</h2>
+      <p>{{ screening()!.startsAt | date:'dd.MM.yyyy · HH:mm' }}</p>
+      <p>{{ screening()!.hallName }} · {{ screening()!.format }}</p>
+      <hr />
+      <p>Vybrané miesta: {{ selectedSeats().length ? selectedSeats().join(', ') : '—' }}</p>
+      <p class="booking-total">Spolu: {{ totalPrice().toFixed(2) }} €</p>
+      <button mat-flat-button color="primary" type="button"
+        [disabled]="selectedSeats().length === 0 || isSaving()" (click)="confirmBooking()">
+        {{ isSaving() ? 'Ukladám…' : 'Potvrdiť rezerváciu' }}
+      </button>
+      @if (confirmationMessage()) { <p class="booking-success" role="status">{{ confirmationMessage() }}</p> }
+    </aside>
+  </section>
+}

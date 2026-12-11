@@ -1,0 +1,5 @@
+.screening-card { height: 100%; background: var(--color-surface); color: var(--color-text); border: 1px solid var(--color-border); }
+mat-card-title { color: var(--color-text); }
+mat-card-subtitle, mat-card-content p { color: var(--color-muted); }
+.screening-time { color: var(--color-accent-hover); font-size: 1.1rem; font-weight: 700; }
+.screening-price { font-weight: 700; }

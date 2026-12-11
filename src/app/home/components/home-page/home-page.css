@@ -1,0 +1,91 @@
+:host {
+  display: block;
+}
+
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.8fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+  min-height: 430px;
+  padding: clamp(1.5rem, 5vw, 4rem);
+  border: 1px solid var(--color-border);
+  border-radius: 1.5rem;
+  background: linear-gradient(135deg, var(--color-surface), var(--color-jet-black));
+  box-shadow: var(--shadow-card);
+}
+
+.home-eyebrow,
+.home-steps__label {
+  color: var(--color-accent-hover);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.home-hero h1 {
+  max-width: 13ch;
+  margin-bottom: 1rem;
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  line-height: 1.05;
+}
+
+.home-intro {
+  max-width: 48ch;
+  color: var(--color-muted);
+  font-size: 1.1rem;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.home-steps {
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background: rgb(27 36 50 / 70%);
+}
+
+.home-steps__label {
+  margin-bottom: 1.2rem;
+}
+
+.home-steps article {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.home-steps article > span {
+  color: var(--color-accent-hover);
+  font-weight: 700;
+}
+
+.home-steps h2 {
+  margin-bottom: 0.25rem;
+  font-size: 1rem;
+}
+
+.home-steps p,
+.home-about p {
+  margin-bottom: 0;
+  color: var(--color-muted);
+}
+
+.home-about {
+  padding: 3rem 0 1rem;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+}

@@ -1,14 +1,13 @@
-import { Component } from '@angular/core';
-import { Movie } from '../../movie/movie';
+import { Component, input } from '@angular/core';
 import { MatCardModule } from '@angular/material/card';
-import { MatIconModule } from '@angular/material/icon';
-import { MatButtonModule } from '@angular/material/button';
-import { MatTooltipModule } from '@angular/material/tooltip';
+import { Movie } from '../../movie.model';
 
 @Component({
-  imports: [Movie, MatCardModule, MatIconModule, MatButtonModule, MatTooltipModule],
+  imports: [MatCardModule],
   selector: 'app-movie-card',
   styleUrl: './movie-card.css',
   templateUrl: './movie-card.html',
 })
-export class MovieCard {}
+export class MovieCard {
+  readonly movie = input.required<Movie>();
+}

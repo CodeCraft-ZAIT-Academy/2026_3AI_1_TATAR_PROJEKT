@@ -1,1 +1,8 @@
-<p>screening-form works!</p>
+<section>
+  @if (id()) {
+    <h1>Upraviť predstavenie</h1>
+    <p>ID predstavenia: {{ id() }}</p>
+  } @else {
+    <h1>Pridať predstavenie</h1>
+  }
+</section>

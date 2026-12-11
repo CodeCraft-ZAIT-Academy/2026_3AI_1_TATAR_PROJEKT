@@ -3,7 +3,9 @@
     {
       "id": 1,
       "title": "Bulvár",
-      "genres": ["Dráma"],
+      "genres": [
+        "Dráma"
+      ],
       "releaseDate": "2026-12-10",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -16,7 +18,9 @@
     {
       "id": 2,
       "title": "Rok Nula: Narodenie Krista",
-      "genres": ["Dráma"],
+      "genres": [
+        "Dráma"
+      ],
       "releaseDate": "2026-12-10",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -29,7 +33,10 @@
     {
       "id": 3,
       "title": "Kameňákovci",
-      "genres": ["Animovaný", "Komédia"],
+      "genres": [
+        "Animovaný",
+        "Komédia"
+      ],
       "releaseDate": "2026-12-10",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -42,7 +49,9 @@
     {
       "id": 4,
       "title": "Fjord",
-      "genres": ["Dráma"],
+      "genres": [
+        "Dráma"
+      ],
       "releaseDate": "2026-12-10",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -55,7 +64,10 @@
     {
       "id": 5,
       "title": "Wildwood: Tajomstvo zakázaného lesa",
-      "genres": ["Animovaný", "Fantasy"],
+      "genres": [
+        "Animovaný",
+        "Fantasy"
+      ],
       "releaseDate": "2026-12-03",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -68,7 +80,10 @@
     {
       "id": 6,
       "title": "Asterix a Obelix: Kráľovstvo Núbie",
-      "genres": ["Animovaný", "Dobrodružný"],
+      "genres": [
+        "Animovaný",
+        "Dobrodružný"
+      ],
       "releaseDate": "2026-12-03",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -81,7 +96,9 @@
     {
       "id": 7,
       "title": "Niečo ako rodina",
-      "genres": ["Komédia"],
+      "genres": [
+        "Komédia"
+      ],
       "releaseDate": "2026-12-03",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -94,7 +111,9 @@
     {
       "id": 8,
       "title": "Tichá priateľka",
-      "genres": ["Dráma"],
+      "genres": [
+        "Dráma"
+      ],
       "releaseDate": "2026-12-03",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -107,7 +126,9 @@
     {
       "id": 9,
       "title": "Vivaldi a ja",
-      "genres": ["Dráma"],
+      "genres": [
+        "Dráma"
+      ],
       "releaseDate": "2026-12-03",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -120,7 +141,9 @@
     {
       "id": 10,
       "title": "Na Vianoce sa vrátim",
-      "genres": ["Komédia"],
+      "genres": [
+        "Komédia"
+      ],
       "releaseDate": "2026-12-03",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -133,7 +156,10 @@
     {
       "id": 11,
       "title": "Šialená noc 2",
-      "genres": ["Akcia", "Komédia"],
+      "genres": [
+        "Akcia",
+        "Komédia"
+      ],
       "releaseDate": "2026-12-03",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -146,7 +172,10 @@
     {
       "id": 12,
       "title": "Príbehy noci",
-      "genres": ["Dráma", "Krimi"],
+      "genres": [
+        "Dráma",
+        "Krimi"
+      ],
       "releaseDate": "2026-12-03",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -159,7 +188,10 @@
     {
       "id": 13,
       "title": "Dovženko. Prvý pohľad",
-      "genres": ["Dráma", "Dobrodružný"],
+      "genres": [
+        "Dráma",
+        "Dobrodružný"
+      ],
       "releaseDate": "2026-12-03",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -172,7 +204,9 @@
     {
       "id": 14,
       "title": "Behemoth!",
-      "genres": ["Dráma"],
+      "genres": [
+        "Dráma"
+      ],
       "releaseDate": "2026-12-03",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -185,7 +219,9 @@
     {
       "id": 15,
       "title": "Dva sršne",
-      "genres": ["Komédia"],
+      "genres": [
+        "Komédia"
+      ],
       "releaseDate": "2026-11-26",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -198,7 +234,9 @@
     {
       "id": 16,
       "title": "Dobré vibrácie",
-      "genres": ["Komédia"],
+      "genres": [
+        "Komédia"
+      ],
       "releaseDate": "2026-11-26",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -211,7 +249,9 @@
     {
       "id": 17,
       "title": "Uvidíš všetko",
-      "genres": ["Dokumentárny"],
+      "genres": [
+        "Dokumentárny"
+      ],
       "releaseDate": "2026-11-26",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -224,7 +264,9 @@
     {
       "id": 18,
       "title": "Musíme prežiť",
-      "genres": ["Dokumentárny"],
+      "genres": [
+        "Dokumentárny"
+      ],
       "releaseDate": "2026-11-26",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -237,7 +279,9 @@
     {
       "id": 19,
       "title": "Ďalšie dobrodružstvá Cliffa Bootha",
-      "genres": ["Dráma"],
+      "genres": [
+        "Dráma"
+      ],
       "releaseDate": "2026-11-26",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -250,7 +294,9 @@
     {
       "id": 20,
       "title": "Malá Amélia",
-      "genres": ["Animovaný"],
+      "genres": [
+        "Animovaný"
+      ],
       "releaseDate": "2026-11-26",
       "releaseYear": 2026,
       "runtimeMinutes": null,
@@ -259,6 +305,142 @@
       "posterUrl": null,
       "overview": "",
       "tmdbId": null
+    }
+  ],
+  "screenings": [
+    {
+      "id": 1,
+      "movieId": 1,
+      "startsAt": "2026-12-12T16:00:00+01:00",
+      "hallName": "Sála 1",
+      "format": "2D",
+      "language": "Slovenské titulky",
+      "price": 9.9
+    },
+    {
+      "id": 2,
+      "movieId": 1,
+      "startsAt": "2026-12-12T19:00:00+01:00",
+      "hallName": "Sála 1",
+      "format": "2D",
+      "language": "Slovenské titulky",
+      "price": 10.9
+    },
+    {
+      "id": 3,
+      "movieId": 3,
+      "startsAt": "2026-12-12T15:00:00+01:00",
+      "hallName": "Sála 2",
+      "format": "2D",
+      "language": "Slovenský dabing",
+      "price": 8.9
+    },
+    {
+      "id": 4,
+      "movieId": 4,
+      "startsAt": "2026-12-12T19:30:00+01:00",
+      "hallName": "Sála 2",
+      "format": "2D",
+      "language": "Slovenské titulky",
+      "price": 10.5
+    },
+    {
+      "id": 5,
+      "movieId": 5,
+      "startsAt": "2026-12-13T13:00:00+01:00",
+      "hallName": "Sála 1",
+      "format": "2D",
+      "language": "Slovenský dabing",
+      "price": 8.9
+    },
+    {
+      "id": 6,
+      "movieId": 6,
+      "startsAt": "2026-12-13T15:30:00+01:00",
+      "hallName": "Sála 1",
+      "format": "2D",
+      "language": "Slovenský dabing",
+      "price": 8.9
+    },
+    {
+      "id": 7,
+      "movieId": 7,
+      "startsAt": "2026-12-13T18:00:00+01:00",
+      "hallName": "Sála 2",
+      "format": "2D",
+      "language": "Originál",
+      "price": 9.9
+    },
+    {
+      "id": 8,
+      "movieId": 11,
+      "startsAt": "2026-12-14T17:45:00+01:00",
+      "hallName": "Sála 1",
+      "format": "2D",
+      "language": "Slovenské titulky",
+      "price": 10.9
+    }
+  ],
+  "bookings": [
+    {
+      "screeningId": 1,
+      "customerEmail": "jakub.tatar4@gmail.com",
+      "seatLabels": [
+        "A3",
+        "C5",
+        "C4"
+      ],
+      "createdAt": "2026-12-11T11:00:09.816Z",
+      "status": "confirmed",
+      "id": 1
+    },
+    {
+      "screeningId": 3,
+      "customerEmail": "jakub.tatar4@gmail.com",
+      "seatLabels": [
+        "B6",
+        "E8",
+        "E7",
+        "E6",
+        "E5",
+        "E4",
+        "E3",
+        "E2",
+        "D1",
+        "E1",
+        "D2",
+        "D3",
+        "D5",
+        "D4",
+        "D7",
+        "D6",
+        "D8",
+        "C8",
+        "C7",
+        "C6",
+        "C5",
+        "C2",
+        "C3",
+        "C1",
+        "B1",
+        "B2",
+        "B3",
+        "B5",
+        "B4",
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "A7",
+        "B7",
+        "A8",
+        "B8"
+      ],
+      "createdAt": "2026-12-11T11:30:33.581Z",
+      "status": "confirmed",
+      "id": 2
     }
   ]
 }

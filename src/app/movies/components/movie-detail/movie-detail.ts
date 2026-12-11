@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 @Component({
   imports: [],
@@ -6,4 +6,6 @@ import { Component } from '@angular/core';
   styleUrl: './movie-detail.css',
   templateUrl: './movie-detail.html',
 })
-export class MovieDetail {}
+export class MovieDetail {
+  readonly id = input.required<string>();
+}

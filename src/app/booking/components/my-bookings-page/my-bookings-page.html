@@ -1,1 +1,22 @@
-<p>my-bookings-page works!</p>
+<header class="bookings-heading">
+  <p class="bookings-eyebrow">Zákaznícky účet</p>
+  <h1>Moje rezervácie</h1>
+</header>
+@if (isLoading()) {
+  <p role="status">Načítavam rezervácie…</p>
+} @else if (errorMessage()) {
+  <p class="bookings-error" role="alert">{{ errorMessage() }}</p>
+} @else {
+  <div class="bookings-list">
+    @for (row of rows(); track row.booking.id) {
+      <article class="booking-item">
+        <div>
+          <h2>{{ row.movieTitle }}</h2>
+          <p>Predstavenie: {{ row.startsAt ? (row.startsAt | date:'dd.MM.yyyy · HH:mm') : '—' }}</p>
+          <p>{{ row.hallName ?? 'Sála' }} · Sedadlá: {{ row.booking.seatLabels.join(', ') }}</p>
+        </div>
+        <span class="booking-status">{{ row.booking.status === 'confirmed' ? 'Potvrdená' : 'Zrušená' }}</span>
+      </article>
+    } @empty { <p>Zatiaľ nemáš žiadne rezervácie.</p> }
+  </div>
+}

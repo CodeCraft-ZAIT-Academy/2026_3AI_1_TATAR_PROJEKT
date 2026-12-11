@@ -1,0 +1,23 @@
+.seat-page-heading { margin-bottom: 1.5rem; }
+.seat-page-eyebrow { color: var(--color-accent-hover); font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.seat-booking-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 1.25rem; align-items: start; }
+.seat-map-card, .booking-summary { padding: clamp(1rem, 3vw, 2rem); border: 1px solid var(--color-border); border-radius: 1rem; background: var(--color-surface); }
+.screen-label { width: min(80%, 500px); margin: 0 auto 2rem; padding: .6rem; border-radius: 0 0 50% 50%; background: var(--color-gunmetal); color: var(--color-text); text-align: center; letter-spacing: .2em; box-shadow: 0 5px 16px rgb(79 140 255 / 20%); }
+.seat-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-bottom: 1.5rem; color: var(--color-muted); font-size: .875rem; }
+.seat-legend span { display: inline-flex; align-items: center; gap: .4rem; }
+.seat-dot, .seat { border: 1px solid var(--color-accent); background: var(--color-jet-black); }
+.seat-dot { width: .8rem; height: .8rem; border-radius: .25rem; }
+.seat-dot--selected, .seat--selected { background: var(--color-accent); color: var(--color-jet-black); }
+.seat-dot--reserved, .seat--reserved { border-color: var(--color-gunmetal); background: var(--color-gunmetal); }
+.seat-grid { display: grid; gap: .65rem; justify-content: center; overflow-x: auto; }
+.seat-row { display: flex; align-items: center; gap: .5rem; }
+.seat-row-label { width: 1.2rem; color: var(--color-muted); text-align: center; }
+.seat { width: clamp(2rem, 7vw, 2.6rem); height: clamp(2rem, 7vw, 2.6rem); border-radius: .55rem .55rem .35rem .35rem; color: var(--color-text); }
+.seat:not(:disabled):hover { border-color: var(--color-accent-hover); transform: translateY(-2px); }
+.seat:disabled { cursor: not-allowed; opacity: .65; }
+.booking-summary { position: sticky; top: 1rem; }
+.booking-summary p { color: var(--color-muted); }
+.booking-total { color: var(--color-text) !important; font-size: 1.2rem; font-weight: 700; }
+.booking-success { margin-top: 1rem; color: #86efac !important; }
+.seat-error { color: #fca5a5; }
+@media (max-width: 800px) { .seat-booking-layout { grid-template-columns: 1fr; } .booking-summary { position: static; } }

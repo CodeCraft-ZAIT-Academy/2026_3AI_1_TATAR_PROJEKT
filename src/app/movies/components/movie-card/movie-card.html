@@ -1,23 +1,40 @@
-<article class="movie-card">
-  <div class="movie-card-poster" aria-label="Plagát filmu">
-    <span>Plagát filmu</span>
-  </div>
+<mat-card class="movie-card">
+  @if (movie().posterUrl; as posterUrl) {
+    <img
+      mat-card-image
+      class="movie-card__poster"
+      [src]="posterUrl"
+      [alt]="'Plagát filmu ' + movie().title"
+    />
+  } @else {
+    <div class="movie-card__poster movie-card__poster--empty">
+      Plagát nie je dostupný
+    </div>
+  }
 
-  <div class="movie-card-content">
-    <p class="movie-card-meta">
-      <span>Žáner</span>
-      <span aria-hidden="true">·</span>
-      <span>Rok vydania</span>
-    </p>
+  <mat-card-header>
+    <mat-card-title>{{ movie().title }}</mat-card-title>
+    <mat-card-subtitle>
+      {{ movie().releaseYear }} · {{ movie().genres.join(', ') }}
+    </mat-card-subtitle>
+  </mat-card-header>
 
-    <h2 class="movie-card-title">Názov filmu</h2>
+  <mat-card-content>
+    @if (movie().overview) {
+      <p class="movie-card__overview">{{ movie().overview }}</p>
+    } @else {
+      <p class="movie-card__overview movie-card__overview--empty">
+        Popis filmu zatiaľ nie je dostupný.
+      </p>
+    }
 
-    <p class="movie-card-rating">
-      <span>10/10</span><mat-icon class="movie-card-rating-icon">star</mat-icon>
-    </p>
-
-    <button class="movie-card-button" type="button">
-      Zobraziť detail
-    </button>
-  </div>
-</article>
+    <div class="movie-card__details">
+      @if (movie().rating !== null) {
+        <span class="movie-card__rating">★ {{ movie().rating }} / 10</span>
+      }
+      @if (movie().runtimeMinutes !== null) {
+        <span>{{ movie().runtimeMinutes }} min</span>
+      }
+    </div>
+  </mat-card-content>
+</mat-card>

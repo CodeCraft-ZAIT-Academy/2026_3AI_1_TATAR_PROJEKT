@@ -1,0 +1,9 @@
+.bookings-heading { margin-bottom: 1.5rem; }
+.bookings-eyebrow { color: var(--color-accent-hover); font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.bookings-list { display: grid; gap: 1rem; }
+.booking-item { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.25rem; border: 1px solid var(--color-border); border-radius: .9rem; background: var(--color-surface); }
+.booking-item h2 { font-size: 1.15rem; }
+.booking-item p { margin-bottom: .35rem; color: var(--color-muted); }
+.booking-status { color: #86efac; white-space: nowrap; }
+.bookings-error { color: #fca5a5; }
+@media (max-width: 600px) { .booking-item { align-items: flex-start; flex-direction: column; } }

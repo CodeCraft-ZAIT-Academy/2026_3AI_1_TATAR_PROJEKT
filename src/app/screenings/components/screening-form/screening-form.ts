@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 @Component({
   imports: [],
@@ -6,4 +6,6 @@ import { Component } from '@angular/core';
   styleUrl: './screening-form.css',
   templateUrl: './screening-form.html',
 })
-export class ScreeningForm {}
+export class ScreeningForm {
+  readonly id = input<string | undefined>();
+}

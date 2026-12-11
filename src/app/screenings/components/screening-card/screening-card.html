@@ -1,1 +1,14 @@
-<p>screening-card works!</p>
+<mat-card class="screening-card">
+  <mat-card-header>
+    <mat-card-title>{{ movie().title }}</mat-card-title>
+    <mat-card-subtitle>{{ movie().genres.join(', ') }}</mat-card-subtitle>
+  </mat-card-header>
+  <mat-card-content>
+    <p class="screening-time">{{ screening().startsAt | date:'dd.MM.yyyy · HH:mm' }}</p>
+    <p>{{ screening().hallName }} · {{ screening().format }} · {{ screening().language }}</p>
+    <p class="screening-price">{{ screening().price.toFixed(2) }} € / miesto</p>
+  </mat-card-content>
+  <mat-card-actions align="end">
+    <a mat-flat-button color="primary" [routerLink]="['/screenings', screening().id, 'seats']">Vybrať sedadlá</a>
+  </mat-card-actions>
+</mat-card>
